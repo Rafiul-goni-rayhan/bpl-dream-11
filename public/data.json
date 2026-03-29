@@ -1,0 +1,82 @@
+[
+  {
+    "playerName": "Virat Kohli",
+    "playarCountry": "India",
+    "playerType": "Batsman",
+    "rating": 95,
+    "battingStyle": "Right-hand bat",
+    "blowingStyle": "Right-arm medium",
+    "price": 15000,
+    "playerImage": "https://i.ibb.co.com/fdJb3CXm/koheli.jpg"
+  },
+  {
+    "playerName": "Babar Azam",
+    "playarCountry": "Pakistan",
+    "playerType": "Batsman",
+    "rating": 93,
+    "battingStyle": "Right-hand bat",
+    "blowingStyle": "Right-arm offbreak",
+    "price": 14000,
+    "playerImage": "https://randomuser.me/api/portraits/men/2.jpg"
+  },
+  {
+    "playerName": "Ben Stokes",
+    "playarCountry": "England",
+    "playerType": "All-rounder",
+    "rating": 92,
+    "battingStyle": "Left-hand bat",
+    "blowingStyle": "Right-arm fast-medium",
+    "price": 14000,
+    "playerImage": "https://randomuser.me/api/portraits/men/3.jpg"
+  },
+  {
+    "playerName": "Kane Williamson",
+    "playarCountry": "New Zealand",
+    "playerType": "Batsman",
+    "rating": 91,
+    "battingStyle": "Right-hand bat",
+    "blowingStyle": "Right-arm offbreak",
+    "price": 13500,
+    "playerImage": "https://randomuser.me/api/portraits/men/4.jpg"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playarCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 90,
+    "battingStyle": "Left-hand bat",
+    "blowingStyle": "Left-arm orthodox",
+    "price": 13000,
+    "playerImage": "https://randomuser.me/api/portraits/men/5.jpg"
+  },
+  {
+    "playerName": "David Warner",
+    "playarCountry": "Australia",
+    "playerType": "Batsman",
+    "rating": 89,
+    "battingStyle": "Left-hand bat",
+    "blowingStyle": "Right-arm legbreak",
+    "price": 12500,
+    "playerImage": "https://randomuser.me/api/portraits/men/6.jpg"
+  },
+  {
+    "playerName": "Joe Root",
+    "playarCountry": "England",
+    "playerType": "Batsman",
+    "rating": 90,
+    "battingStyle": "Right-hand bat",
+    "blowingStyle": "Right-arm offbreak",
+    "price": 12800,
+    "playerImage": "https://randomuser.me/api/portraits/men/7.jpg"
+  },
+  {
+    "playerName": "Hardik Pandya",
+    "playarCountry": "India",
+    "playerType": "All-rounder",
+    "rating": 88,
+    "battingStyle": "Right-hand bat",
+    "blowingStyle": "Right-arm fast-medium",
+    "price": 12000,
+    "playerImage": "https://randomuser.me/api/portraits/men/8.jpg"
+  }
+]
